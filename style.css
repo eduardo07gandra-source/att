@@ -1,0 +1,144 @@
+/* ====== ESTILOS GERAIS ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+/* ====== EXERCÍCIO 2 – HEADER ====== */
+header {
+    background: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ====== EXERCÍCIO 1 – FLEX ====== */
+.flex-layout {
+    display: flex;
+    gap: 10px;
+}
+
+.flex-box {
+    flex: 1;
+    background: #ddd;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ====== EXERCÍCIO 3 – TEXTO ====== */
+.texto {
+    font-size: 32px;
+}
+
+/* ====== EXERCÍCIO 4 – MENU ====== */
+.menu {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    gap: 15px;
+}
+
+.menu li {
+    background: #444;
+    color: white;
+    padding: 10px;
+}
+
+/* ====== EXERCÍCIO 5 – LARGURA ====== */
+.box-50 {
+    width: 50%;
+    background: #aaa;
+    padding: 20px;
+}
+
+/* ====== EXERCÍCIO 6 – GRID ====== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.card {
+    background: #ccc;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ====== EXERCÍCIO 8 – BOTÃO ====== */
+.btn {
+    padding: 20px 40px;
+    font-size: 18px;
+}
+
+/* ====== EXERCÍCIO 9 – FLEX DIRECTION ====== */
+.flex-direction {
+    display: flex;
+    gap: 10px;
+}
+
+.flex-direction div {
+    background: #999;
+    padding: 20px;
+}
+
+/* ====== MEDIA QUERY CELULAR ====== */
+@media (max-width: 600px) {
+
+    /* Exercício 1 */
+    .flex-layout {
+        flex-direction: column;
+    }
+
+    /* Exercício 2 */
+    header {
+        background: green;
+    }
+
+    /* Exercício 3 */
+    .texto {
+        font-size: 18px;
+    }
+
+    /* Exercício 5 */
+    .box-50 {
+        width: 100%;
+    }
+
+    /* Exercício 6 */
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Exercício 7 */
+    .imagem {
+        display: none;
+    }
+
+    /* Exercício 8 */
+    .btn {
+        padding: 10px 20px;
+    }
+
+    /* Exercício 9 */
+    .flex-direction {
+        flex-direction: column;
+    }
+}
+
+/* ====== MEDIA QUERY TABLET ====== */
+@media (max-width: 768px) {
+
+    /* Exercício 4 */
+    .menu {
+        flex-direction: column;
+    }
+}
